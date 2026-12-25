@@ -1,4 +1,5 @@
 import crypto from 'node:crypto';
+import { Buffer } from 'node:buffer';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Request, Response } from 'express';
@@ -113,7 +114,7 @@ export async function handleStreamRequest(req: Request, res: Response): Promise<
       if (!upstream.headers['content-type']) {
         res.setHeader('Content-Type', track.mimeType || 'audio/mpeg');
       }
-      upstream.stream.on('error', (err) => {
+     upstream.stream.on('error', (err: Error) => {
         console.error('[stream] Drive stream error:', err);
         if (!res.headersSent) res.status(502).end();
         else res.end();
