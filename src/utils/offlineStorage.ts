@@ -1,6 +1,6 @@
 import { Capacitor } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
-import type { DownloadedTrack, Track } from '../types';
+import type { DownloadedTrack, Track } from '../types.js';
 
 const DB_NAME = 'vaayu-offline-db';
 const DB_VERSION = 1;
