@@ -1,0 +1,17 @@
+# Backend
+backend/node_modules/
+backend/dist/
+backend/data/
+backend/.env
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore/keystore.properties
+android/keystore/*.jks
+
+# OS
+.DS_Store
+*.log
